@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Niva Bupa - M0 to M4 Achievers Celebration</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- AOS (Animate On Scroll) Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        serif: ['Cinzel', 'serif'],
+                        script: ['Great Vibes', 'cursive'],
+                    },
+                    colors: {
+                        niva: {
+                            blue: '#0055A5',
+                            lightblue: '#00A3E0',
+                            orange: '#FF8200',
+                            dark: '#050D1A',
+                            cardBg: '#0B172A'
+                        },
+                        gold: {
+                            300: '#FCE082',
+                            400: '#E6C251',
+                            500: '#D4AF37',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #FFF0B3 0%, #E6C251 50%, #FF8200 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .glass-card {
+            background: rgba(11, 23, 42, 0.75);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(212, 175, 55, 0.25);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .glass-card:hover {
+            border-color: rgba(255, 130, 0, 0.7);
+            box-shadow: 0 10px 30px -10px rgba(255, 130, 0, 0.3);
+            transform: translateY(-6px);
+        }
+
+        .divider-line {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            margin: 16px 0;
+        }
+        .divider-line::before, .divider-line::after {
+            content: '';
+            height: 1px;
+            width: 60px;
+            background: linear-gradient(to right, transparent, #D4AF37);
+        }
+        .divider-line::after {
+            background: linear-gradient(to left, transparent, #D4AF37);
+        }
+
+        /* Custom Keyframe Animations */
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-12px); }
+        }
+
+        @keyframes pulseGlow {
+            0%, 100% { opacity: 0.2; transform: scale(1); }
+            50% { opacity: 0.4; transform: scale(1.1); }
+        }
+
+        .animate-float {
+            animation: float 5s ease-in-out infinite;
+        }
+
+        .animate-glow {
+            animation: pulseGlow 6s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="bg-niva-dark text-slate-100 font-sans antialiased selection:bg-niva-orange selection:text-white overflow-x-hidden">
+
+    <!-- HERO SECTION -->
+    <section class="relative min-h-screen flex flex-col items-center justify-center text-center p-6 bg-gradient-to-b from-[#020710] via-niva-dark to-[#091528] overflow-hidden">
+        
+        <!-- Animated Background Glow Orbs -->
+        <div class="absolute top-1/4 left-1/2 -translate-x-1/2 w-[500px] h-[500px] bg-niva-blue/20 rounded-full blur-[140px] pointer-events-none animate-glow"></div>
+        <div class="absolute bottom-10 right-10 w-80 h-80 bg-niva-orange/15 rounded-full blur-[100px] pointer-events-none animate-glow" style="animation-delay: 2s;"></div>
+
+        <!-- Corporate Brand Top Logo -->
+        <div data-aos="zoom-in" data-aos-duration="1000" class="bg-white/95 px-6 py-2.5 rounded-2xl shadow-2xl mb-6 animate-float">
+            <span class="text-niva-blue font-black text-3xl tracking-tighter">niva</span>
+            <span class="text-niva-lightblue font-bold text-sm block -mt-1">Bupa <i class="fa-solid fa-heart-pulse text-niva-orange"></i></span>
+        </div>
+        
+        <p data-aos="fade-down" data-aos-delay="200" class="text-xs uppercase tracking-[0.3em] font-semibold text-niva-lightblue mb-2">Healthier You. Happier Tomorrow.</p>
+        <span data-aos="fade-down" data-aos-delay="300" class="text-xs font-bold text-niva-orange uppercase tracking-widest bg-niva-orange/10 border border-niva-orange/30 px-4 py-1 rounded-full mb-8">
+            Warangal Branch
+        </span>
+
+        <!-- Main Invitation Headline -->
+        <p data-aos="fade-up" data-aos-delay="400" class="font-script text-4xl sm:text-5xl text-amber-200 mb-2">Cordially Invites You To</p>
+        <h1 data-aos="zoom-in" data-aos-delay="500" data-aos-duration="1200" class="font-serif text-4xl sm:text-6xl md:text-7xl font-extrabold gold-gradient-text tracking-wide uppercase leading-tight">
+            M0 to M4 <br><span class="font-script text-5xl sm:text-7xl text-amber-300 font-normal lowercase italic">Achievers</span>
+        </h1>
+
+        <div data-aos="fade-up" data-aos-delay="600" class="divider-line my-6">
+            <i class="fa-solid fa-crown text-amber-400 text-sm"></i>
+        </div>
+
+        <p data-aos="fade-up" data-aos-delay="700" class="text-sm sm:text-base text-slate-300 max-w-xl mx-auto italic font-light px-4">
+            "Your dedication, commitment, and exceptional performance have taken us forward. Let’s take a break and celebrate our success together!"
+        </p>
+
+        <!-- Animated Scroll Indicator -->
+        <a href="#event-details" class="absolute bottom-8 flex flex-col items-center text-xs text-amber-400/70 hover:text-amber-300 transition-colors">
+            <span class="mb-2 uppercase tracking-widest">Scroll Down</span>
+            <i class="fa-solid fa-chevron-down animate-bounce text-sm text-niva-orange"></i>
+        </a>
+    </section>
+
+    <!-- EVENT DETAILS SECTION -->
+    <section id="event-details" class="py-20 px-4 relative max-w-5xl mx-auto">
+        
+        <div class="text-center mb-12" data-aos="fade-up">
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold gold-gradient-text">Event Schedule</h2>
+            <div class="divider-line">
+                <i class="fa-solid fa-star text-amber-400 text-xs"></i>
+            </div>
+            <p class="text-slate-400 text-sm">Join us for an unforgettable evening of celebration</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Date Card -->
+            <div class="glass-card p-8 rounded-2xl text-center group" data-aos="fade-right" data-aos-delay="100">
+                <div class="w-16 h-16 bg-niva-orange/20 text-niva-orange rounded-full flex items-center justify-center text-2xl mx-auto mb-4 group-hover:rotate-12 transition-transform duration-300">
+                    <i class="fa-regular fa-calendar-check"></i>
+                </div>
+                <h3 class="text-xs uppercase tracking-widest text-slate-400 font-semibold mb-1">Date</h3>
+                <p class="text-2xl font-serif font-bold text-white">1st August</p>
+                <p class="text-xs text-amber-300 mt-1 font-medium">Mark Your Calendar</p>
+            </div>
+
+            <!-- Time Card -->
+            <div class="glass-card p-8 rounded-2xl text-center group" data-aos="fade-up" data-aos-delay="200">
+                <div class="w-16 h-16 bg-niva-lightblue/20 text-niva-lightblue rounded-full flex items-center justify-center text-2xl mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
+                    <i class="fa-regular fa-clock"></i>
+                </div>
+                <h3 class="text-xs uppercase tracking-widest text-slate-400 font-semibold mb-1">Time</h3>
+                <p class="text-2xl font-serif font-bold text-white">4:00 PM</p>
+                <p class="text-xs text-amber-300 mt-1 font-medium">Onwards</p>
+            </div>
+
+            <!-- Venue Card -->
+            <div class="glass-card p-8 rounded-2xl text-center group" data-aos="fade-left" data-aos-delay="300">
+                <div class="w-16 h-16 bg-emerald-500/20 text-emerald-400 rounded-full flex items-center justify-center text-2xl mx-auto mb-4 group-hover:-rotate-12 transition-transform duration-300">
+                    <i class="fa-solid fa-hotel"></i>
+                </div>
+                <h3 class="text-xs uppercase tracking-widest text-slate-400 font-semibold mb-1">Venue</h3>
+                <p class="text-xl font-serif font-bold text-white">MANGO FARM STAY RESORT</p>
+                <p class="text-xs text-amber-300 mt-1 font-medium">Inavole, Hanamkonda</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- COUNTDOWN TIMER SECTION -->
+    <section class="py-16 bg-niva-cardBg/50 border-y border-amber-400/20 text-center relative">
+        <div class="max-w-4xl mx-auto px-4" data-aos="zoom-in">
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold text-white mb-2">Counting Down To Celebration</h2>
+            <p class="text-slate-400 text-xs uppercase tracking-widest mb-8">Let's Unwind, Connect & Create Memories!</p>
+
+            <div class="grid grid-cols-4 gap-3 sm:gap-6 max-w-xl mx-auto">
+                <div class="glass-card p-4 rounded-xl transform hover:scale-105 transition-transform">
+                    <span id="days" class="text-2xl sm:text-4xl font-extrabold text-niva-orange block">00</span>
+                    <span class="text-[10px] sm:text-xs text-slate-400 uppercase tracking-wider">Days</span>
+                </div>
+                <div class="glass-card p-4 rounded-xl transform hover:scale-105 transition-transform">
+                    <span id="hours" class="text-2xl sm:text-4xl font-extrabold text-niva-orange block">00</span>
+                    <span class="text-[10px] sm:text-xs text-slate-400 uppercase tracking-wider">Hours</span>
+                </div>
+                <div class="glass-card p-4 rounded-xl transform hover:scale-105 transition-transform">
+                    <span id="minutes" class="text-2xl sm:text-4xl font-extrabold text-niva-orange block">00</span>
+                    <span class="text-[10px] sm:text-xs text-slate-400 uppercase tracking-wider">Minutes</span>
+                </div>
+                <div class="glass-card p-4 rounded-xl transform hover:scale-105 transition-transform">
+                    <span id="seconds" class="text-2xl sm:text-4xl font-extrabold text-niva-orange block">00</span>
+                    <span class="text-[10px] sm:text-xs text-slate-400 uppercase tracking-wider">Seconds</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HIGHLIGHTS & ACTIVITIES -->
+    <section class="py-20 px-4 max-w-6xl mx-auto">
+        <div class="text-center mb-16" data-aos="fade-up">
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold gold-gradient-text">What We Have Planned</h2>
+            <div class="divider-line">
+                <i class="fa-solid fa-glass-water text-amber-400 text-xs"></i>
+            </div>
+            <p class="text-slate-400 text-sm">Special perks reserved for our top achievers</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="glass-card p-6 rounded-2xl border border-amber-400/20 text-center" data-aos="fade-up" data-aos-delay="100">
+                <i class="fa-solid fa-utensils text-3xl text-amber-400 mb-4 block animate-bounce" style="animation-duration: 3s;"></i>
+                <h3 class="font-bold text-white mb-2">Delicious Dinner</h3>
+                <p class="text-xs text-slate-400 leading-relaxed">Exquisite resort dining menu crafted for the team.</p>
+            </div>
+
+            <div class="glass-card p-6 rounded-2xl border border-amber-400/20 text-center" data-aos="fade-up" data-aos-delay="200">
+                <i class="fa-solid fa-gamepad text-3xl text-amber-400 mb-4 block animate-bounce" style="animation-duration: 3.2s;"></i>
+                <h3 class="font-bold text-white mb-2">Fun Activities & Games</h3>
+                <p class="text-xs text-slate-400 leading-relaxed">Exciting group games and team engagement activities.</p>
+            </div>
+
+            <div class="glass-card p-6 rounded-2xl border border-amber-400/20 text-center" data-aos="fade-up" data-aos-delay="300">
+                <i class="fa-solid fa-award text-3xl text-amber-400 mb-4 block animate-bounce" style="animation-duration: 3.4s;"></i>
+                <h3 class="font-bold text-white mb-2">Recognition & Motivation</h3>
+                <p class="text-xs text-slate-400 leading-relaxed">Celebrating performance milestones and achievements.</p>
+            </div>
+
+            <div class="glass-card p-6 rounded-2xl border border-amber-400/20 text-center" data-aos="fade-up" data-aos-delay="400">
+                <i class="fa-solid fa-users text-3xl text-amber-400 mb-4 block animate-bounce" style="animation-duration: 3.6s;"></i>
+                <h3 class="font-bold text-white mb-2">Team Bonding</h3>
+                <p class="text-xs text-slate-400 leading-relaxed">Unwind and connect with colleagues across Warangal branch.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- LEADERSHIP & CONTACT CARDS -->
+    <section class="py-16 px-4 bg-slate-900/40 relative">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-12" data-aos="fade-up">
+                <h2 class="font-serif text-3xl font-bold text-white">Event Hosts & Leadership</h2>
+                <div class="divider-line">
+                    <i class="fa-solid fa-handshake text-amber-400 text-xs"></i>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Host Card -->
+                <div class="glass-card p-8 rounded-2xl border border-amber-400/30 text-center relative overflow-hidden" data-aos="fade-right">
+                    <div class="absolute -right-6 -bottom-6 text-amber-400/5 text-8xl pointer-events-none">
+                        <i class="fa-solid fa-crown"></i>
+                    </div>
+                    <span class="text-[10px] uppercase font-bold tracking-widest text-niva-orange block mb-1">Invited By</span>
+                    <p class="text-xs text-slate-400 mb-3">Culter Head</p>
+                    <h3 class="font-serif text-2xl font-extrabold text-white tracking-wide">RAKESH SIR</h3>
+                    <p class="text-xs text-amber-200/80 mt-2">Warangal Branch Leadership</p>
+                </div>
+
+                <!-- Manager Card -->
+                <div class="glass-card p-8 rounded-2xl border border-niva-lightblue/30 text-center relative overflow-hidden" data-aos="fade-left">
+                    <div class="absolute -right-6 -bottom-6 text-niva-lightblue/5 text-8xl pointer-events-none">
+                        <i class="fa-solid fa-id-card"></i>
+                    </div>
+                    <span class="text-[10px] uppercase font-bold tracking-widest text-niva-lightblue block mb-1">Manager Branch</span>
+                    <p class="text-xs text-slate-400 mb-3">Coordinating Officer</p>
+                    <h3 class="font-serif text-2xl font-extrabold text-white capitalize">Ande Arun Kumar</h3>
+                    
+                    <a href="tel:9700526642" class="inline-flex items-center gap-2 mt-4 bg-niva-orange hover:bg-amber-600 text-white text-xs font-bold px-6 py-3 rounded-full transition-all hover:scale-105 shadow-lg shadow-orange-500/30">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>Call: 9700526642</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROMOTIONAL BANNER SECTION FOR PIXELCODE.IN (ABOVE MAP) -->
+    <section class="py-12 px-4 max-w-4xl mx-auto" data-aos="zoom-in">
+        <div class="relative rounded-3xl p-8 sm:p-10 overflow-hidden bg-gradient-to-r from-slate-900 via-niva-cardBg to-slate-900 border border-niva-lightblue/40 shadow-2xl">
+            <!-- Background Glow Decor -->
+            <div class="absolute -right-10 -bottom-10 w-48 h-48 bg-niva-lightblue/20 rounded-full blur-2xl pointer-events-none"></div>
+            <div class="absolute -left-10 -top-10 w-48 h-48 bg-niva-orange/20 rounded-full blur-2xl pointer-events-none"></div>
+
+            <div class="relative z-10 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+                <div class="flex flex-col md:flex-row items-center gap-5">
+                    <div class="w-16 h-16 rounded-2xl bg-white/10 p-2 border border-white/20 shrink-0 shadow-inner flex items-center justify-center">
+                        <img src="https://pixelcode.in/website%20icon.png" alt="PixelCode Icon" class="w-full h-full object-contain filter drop-shadow">
+                    </div>
+                    <div>
+                        <div class="inline-block bg-niva-lightblue/10 text-niva-lightblue text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-widest border border-niva-lightblue/20 mb-2">
+                            Digital Agency Partner
+                        </div>
+                        <h3 class="text-xl sm:text-2xl font-bold text-white">Need a <span class="text-niva-orange">Website</span> like this?</h3>
+                        <p class="text-xs text-slate-300 mt-1 max-w-md">Get custom web applications, event landing pages, and digital branding developed by experts at <span class="text-white font-semibold">PixelCode.in</span>.</p>
+                    </div>
+                </div>
+
+                <a href="https://pixelcode.in" target="_blank" class="shrink-0 bg-gradient-to-r from-niva-orange to-amber-500 hover:from-amber-500 hover:to-niva-orange text-white text-xs font-extrabold uppercase tracking-wider px-6 py-3.5 rounded-full shadow-lg shadow-orange-500/20 transition-all hover:scale-105 flex items-center gap-2">
+                    <span>Contact PixelCode</span>
+                    <i class="fa-solid fa-arrow-right-long"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- LOCATION & GOOGLE MAPS -->
+    <section class="pb-20 pt-6 px-4 max-w-6xl mx-auto">
+        <div class="text-center mb-12" data-aos="fade-up">
+            <h2 class="font-serif text-3xl font-bold gold-gradient-text">Venue Location</h2>
+            <div class="divider-line">
+                <i class="fa-solid fa-location-dot text-amber-400 text-xs"></i>
+            </div>
+            <p class="text-slate-300 font-medium">Mango Farm Stay Resort</p>
+            <a href="https://www.google.com/maps/place/Mango+Farm+Stay+Resort/@17.850725,79.5291491,17z/data=!4m14!1m7!3m6!1s0x3a33573b53f4bd1b:0x69f1d75cf05cbdec!2sMango+Farm+Stay+Resort!8m2!3d17.8505974!4d79.5312379!16s%2Fg%2F11v9vlyznr!3m5!1s0x3a33573b53f4bd1b:0x69f1d75cf05cbdec!8m2!3d17.8505974!4d79.5312379!16s%2Fg%2F11v9vlyznr" target="_blank" class="text-xs text-niva-lightblue hover:underline mt-1 inline-block">
+                Open in Google Maps App <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+            </a>
+        </div>
+
+        <div class="glass-card p-3 rounded-2xl border border-amber-400/20 h-[450px]" data-aos="zoom-in">
+            <!-- Exact Mango Farm Stay Resort Embed Frame -->
+            <iframe 
+                title="Mango Farm Stay Resort Location Map"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3797.742010107385!2d79.5291490683178!3d17.85072503732423!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a33573b53f4bd1b%3A0x69f1d75cf05cbdec!2sMango%20Farm%20Stay%20Resort!5e0!3m2!1sen!2sin!4v1785411692623!5m2!1sen!2sin" 
+                width="100%" 
+                height="100%" 
+                style="border:0; filter: contrast(1.05);" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="strict-origin-when-cross-origin"
+                class="rounded-xl">
+            </iframe>
+        </div>
+    </section>
+
+    <!-- CLEAN FOOTER -->
+    <footer class="py-12 bg-[#020710] border-t border-amber-400/20 text-center px-4">
+        <div class="max-w-md mx-auto" data-aos="fade-up">
+            <h2 class="font-script text-4xl text-amber-300 mb-2">Thank You!</h2>
+            <div class="divider-line">
+                <i class="fa-solid fa-heart text-niva-orange text-xs"></i>
+            </div>
+            <p class="text-xs text-slate-400">We look forward to celebrating your success with us!</p>
+
+            <div class="mt-8 text-[11px] text-slate-500 space-y-1">
+                <p>Niva Bupa Health Insurance • Warangal Branch</p>
+                <p>Inviting M0 to M4 Achievers • 1st August Event</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AOS JS Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize AOS animations
+        AOS.init({
+            duration: 900,
+            once: true,
+            offset: 80
+        });
+
+        // Countdown timer targeting August 1st
+        const targetDate = new Date('August 1, 2026 16:00:00').getTime();
+
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const difference = targetDate - now;
+
+            if (difference > 0) {
+                const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((difference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((difference % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((difference % (1000 * 60)) / 1000);
+
+                document.getElementById('days').innerText = String(days).padStart(2, '0');
+                document.getElementById('hours').innerText = String(hours).padStart(2, '0');
+                document.getElementById('minutes').innerText = String(minutes).padStart(2, '0');
+                document.getElementById('seconds').innerText = String(seconds).padStart(2, '0');
+            } else {
+                document.getElementById('days').innerText = "00";
+                document.getElementById('hours').innerText = "00";
+                document.getElementById('minutes').innerText = "00";
+                document.getElementById('seconds').innerText = "00";
+            }
+        }
+
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+    </script>
+</body>
+</html>
